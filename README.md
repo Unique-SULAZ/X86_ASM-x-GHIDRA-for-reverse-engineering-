@@ -6,8 +6,8 @@ everything i have learned in regards to X86 ASM & GHIDRA will be documented and 
 
 [1.1_ENDIANNES_CONCEPT](https://github.com/U-as-in-Unique/X86_ASM-x-GHIDRA-for-reverse-engineering-/blob/main/01_BASICS/1.1_ENDIANNES_CONCEPT.md)
 
-" - - - - - - - - - - - - - - - - - "
+ - - - - - - - - - - - - - - - - - 
 
 [1.2_REGISTERS](https://github.com/U-as-in-Unique/X86_ASM-x-GHIDRA-for-reverse-engineering-/blob/main/1.2_REGISTERS.md)
 
-" - - - - - - - - - - - - - - - - - "
+ - - - - - - - - - - - - - - - - - 
