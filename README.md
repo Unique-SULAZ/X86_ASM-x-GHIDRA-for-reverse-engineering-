@@ -8,6 +8,6 @@ everything i have learned in regards to X86 ASM & GHIDRA will be documented and 
 
  - - - - - - - - - - - - - - - - - 
 
-[1.2_REGISTERS](https://github.com/U-as-in-Unique/X86_ASM-x-GHIDRA-for-reverse-engineering-/blob/main/1.2_REGISTERS.md)
+[1.2_REGISTERS](https://github.com/Unique-SULAZ/X86_ASM-x-GHIDRA-for-reverse-engineering-/blob/main/01_BASICS/1.2_REGISTERS.md)
 
  - - - - - - - - - - - - - - - - - 
